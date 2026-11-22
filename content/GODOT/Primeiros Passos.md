@@ -65,12 +65,13 @@ Sinais também podem indicar colisão de objetos, a entrada do objeto em uma ár
 Assim que abrir a GODOT a primeira tela que irá aparecer é o **Gerenciador de Projetos** e por padrão ele vai estar na aba **"Projetos"**
 - Se tiver em outro idioma, você pode acessar **"Settings"** do lado superior direito e trocar para português
 ## Criando um novo projeto
+Um projeto Godot é só uma pasta com um arquivo `project.godot` dentro. Todo o resto (cenas, scripts, assets) são arquivos normais dessa pasta
 - Clicar em **`+ Criar`**
 - Colocar o **nome do projeto** (ele já atualiza o `Caminho do Projeto` automaticamente)
 	- Podemos também mudar a pasta se quisermos indo em `Navegar`
 	- Por padrão já vem selecionado pra ele mesmo criar a pasta
-- Definir o **`Renderizador`** (não precisa preocupar pro primeiro projeto, mas abaixo deixei uma explicação rápida para entender a diferença)
-	- **Avançado+**: permite muito **mais complexidade no desenvolvimento** (até 3D complexo) mas apenas para plataformas de **desktop**
+- Definir o **`Renderizador`**. Nesse momento não precisa preocupar pro seu primeiro projeto, mas para projetos maiores, essa vai ser uma decisão bem importante na criação do projeto (pois é **difícil trocar depois**). Abaixo deixei uma explicação rápida para entender a diferença) ->
+	- **Avançado+**: permite muito **mais complexidade no desenvolvimento** (até 3D complexo) mas apenas para plataformas de **desktop** (melhor escolha pra 3D com iluminação mas não exporta para web)
 	- **Mobile**: Desktop + **mobile** mas é **menos escalável para cenas complexas / 3D**
 	- **Compatibilidade**: também roda **web** porém com menos recursos, tem renderização bem mais rápida de cenas simples. Usa renderizador **OpenGL 3**
 	 ![Renderizador.png](../imagens/GODOT/Renderizador.png)
