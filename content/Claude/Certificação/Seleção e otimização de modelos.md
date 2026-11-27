@@ -74,12 +74,12 @@ Alguns conceitos importantes:
 ## Modelos
 Por padrão, os modelos disponíveis atualmente são:
 
-| Faixa              | Perfil                                                                            | Quando usar                                                                   |
-| ------------------ | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| **Fable** (Mythos) | acima do Opus; o mais capaz; Mythos com salvaguardas extras (bio, cyber, LLM R&D) | fronteira: tarefas que Opus não resolve; acesso e custo mais restritos        |
-| **Opus**           | mais capaz da linha clássica, mais caro, mais lento                               | raciocínio complexo, análise longa, código difícil, agentes com muitas etapas |
-| **Sonnet**         | equilíbrio: quase a qualidade do Opus, fração do custo                            | padrão pra quase tudo em produção                                             |
-| **Haiku**          | mais rápido e mais barato, menos capaz                                            | classificação, extração simples, roteamento, alto volume, latência crítica    |
+| Faixa              | Perfil                                                                                                            | Quando usar                                                                   |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| **Mythos / Fable** | acima do Opus; os mais capazes; mesmo modelo de base, sendo o Fable a versão com salvaguardas extras (bio, cyber) | tarefas que Opus não resolve; acesso e custo mais restritos                   |
+| **Opus**           | mais capaz da linha clássica, mais caro, mais lento                                                               | raciocínio complexo, análise longa, código difícil, agentes com muitas etapas |
+| **Sonnet**         | equilíbrio: quase a qualidade do Opus, fração do custo                                                            | padrão pra quase tudo em produção                                             |
+| **Haiku**          | mais rápido e mais barato, menos capaz                                                                            | classificação, extração simples, roteamento, alto volume, latência crítica    |
 - A ordem de preço **aumenta cerca de ~5–10× a cada modelo**
 	- Mudar o modelo é a maior alavanca de custos
 
