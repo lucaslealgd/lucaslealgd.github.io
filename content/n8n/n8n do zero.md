@@ -241,11 +241,13 @@ Ao clicar nesse botão ele vai abrir um pop up onde vamos **escrever o nome e o 
 
 Após adicionar as colunas mostradas nessa tabela, ficaremos exatamente com o seguinte Data Table:
 
-| Coluna       | Tipo     |
-| ------------ | -------- |
-| `empresa`    | string   |
-| `valor`      | number   |
-| `vencimento` | datetime |
+| Coluna       | Tipo   |
+| ------------ | ------ |
+| `empresa`    | string |
+| `valor`      | number |
+| `vencimento` | string |
+
+Escolhemos deixar a coluna vencimento como string pois não podemos garantir que o modelo vai devolver a data exatamente no formato que um campo datetime espera, e nem mesmo que haverá um valor (ele não é obrigatório). Por isso vamos salvar como string, e em notas futuras explicaremos como criar um processo de validação e ajuste desse dado.
 
 ![n8n_DataTable3.png](../imagens/n8n/n8n_DataTable3.png)
 
