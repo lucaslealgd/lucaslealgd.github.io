@@ -17,10 +17,10 @@ Feito isso, acesse esse link:
 https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b
 
 E então clique no **seu usuário** no canto superior direito, vá em "**API Keys**" e então em "**Generate API Key**". 
-![NVIDIA1.png](../imagens/n8n/NVIDIA1.png)
+![NVIDIA1.png](NVIDIA1.png)
 
 Selecione o nome, prazo de expiração e clique em "**Generate Key**". Em seguida copie o valor gerado e salve em um local seguro. Não será possível obter esse valor novamente.
-![NVIDIA2.png](../imagens/n8n/NVIDIA2.png)
+![NVIDIA2.png](NVIDIA2.png)
 ## Cadastrando no n8n
 Preencha com as seguintes informações:
 1. **Language Models**: OpenAI Chat Model

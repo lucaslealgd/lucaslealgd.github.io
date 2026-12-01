@@ -20,9 +20,9 @@ Depois de instalado, aparece um **aplicativo chamado “Ubuntu” no menu Inicia
 - Por fim, ele vai perguntar se você quer enviar relatórios de usabilidade pro Ubuntu e você pode escolher o que achar melhor (isso não impacta em nada a instalação do n8n)
 	- Escolha **"y"** para sim, **"n"** para não e **"e"** para ver um exemplo do relatório
 - Feitos todos esses passos, o WSL já foi instalado e você já pode fechar essa janela
-	![n8n_InstalacaoWSL.png](../imagens/n8n/n8n_InstalacaoWSL.png)
+	![n8n_InstalacaoWSL.png](n8n_InstalacaoWSL.png)
 - E o aplicativo do Ubuntu já está disponível no seu computador
-	![n8n_Ubuntu.png](../imagens/n8n/n8n_Ubuntu.png)
+	![n8n_Ubuntu.png](n8n_Ubuntu.png)
 
 ### 2. Instalar o Docker Desktop
 As versões mais atuais do n8n **só são distribuídas em containers Docker**.
@@ -36,7 +36,7 @@ Uma observação: nem todo programa em container exige abrir o terminal do Linux
 - Selecione "**Docker Desktop for Windows**" (ou a versão do seu sistema) e clique no "**Docker Desktop for Windows - x86_64**" (ou a sua versão)
 - Procure pelo arquivo executável que foi baixado na sua pasta de Downloads e dê 2 cliques nele
 - Selecione "**Per-user installation**" e "**WSL 2**" e então dê "**OK**"
-	![n8n_InstalacaoDocker.png](../imagens/n8n/n8n_InstalacaoDocker.png)
+	![n8n_InstalacaoDocker.png](n8n_InstalacaoDocker.png)
 - Ele irá abrir uma nova janela de instalação e quando ela for finalizada é só apertar em "**Close**" que tudo já vai estar instalado
 - Feito isso abra o **Docker Desktop**, clique em "**Accept**" na primeira tela que aparecer e na tela de login pode clicar em "**skip**" (não precisa criar conta agora, se quiser você poderá fazer isso depois)
 ### 3. Ligar o Docker ao Ubuntu
@@ -49,13 +49,13 @@ Por padrão o Ubuntu não enxerga o Docker que instalamos no Windows, então ess
 - Ative o "**Enable integration with my default WSL distro**"
 - Em "**Enable integration with additional distros**" selecione "**Ubuntu**"
 - Clique em "**Apply & Restart Engine**"
-![n8n_DockerSettings.png](../imagens/n8n/n8n_DockerSettings.png)
+![n8n_DockerSettings.png](n8n_DockerSettings.png)
 
 **Conferir:**
 Para garantir que tudo está funcionando corretamente, siga os passos:
 - Abra o app "**Ubuntu**"
 - Execute `docker compose version`
-	![n8n_DockerVersion.png](../imagens/n8n/n8n_DockerVersion.png)
+	![n8n_DockerVersion.png](n8n_DockerVersion.png)
 - Se a resposta for:
 	- “Docker Compose version” seguido de um número: **OK!**
 	- "Command not found": **ERRO NA INSTALAÇÃO**
@@ -72,27 +72,27 @@ Com o **Docker Desktop aberto**, **abra o Ubuntu** e nele execute `cd ~` para ir
 	- `sh get-n8n.sh` (executa)
 
 A execução pode demorar alguns minutos e vai terminar com "**All set!**" como mostrado abaixo:
-![n8n_OneLineSetup.png](../imagens/n8n/n8n_OneLineSetup.png)
+![n8n_OneLineSetup.png](n8n_OneLineSetup.png)
 
 Com isso, o n8n já está disponível em `http://localhost:5678`!
 ### 5. Abrir o n8n
 No seu navegador (Chrome, Edge, etc), digite `http://localhost:5678` na barra de endereços e ele já vai abrir o n8n
 Faça seu cadastro com e-mail, nome e senha e clique em "**Next**"
-![n8n_Cadastro.png](../imagens/n8n/n8n_Cadastro.png)
+![n8n_Cadastro.png](n8n_Cadastro.png)
 
 Obs: esse cadastro é uma conta local, guardada apenas na sua máquina (não está no servidor do n8n)
 
 Preencha as informações de acordo com você e sua empresa e clique em "**Get started**", se você não estiver em uma empresa na primeira opção escolha "**I'm not using n8n for work**"
-![n8n_Customize.png](../imagens/n8n/n8n_Customize.png)
+![n8n_Customize.png](n8n_Customize.png)
 
 Pode ser que o n8n esteja oferecendo algumas features grátis e caso você deseje receber uma chave de licença basta colocar o seu e-mail e então clicar em "**Send me a free license key**". Caso não queira receber, basta clicar em "**Skip**"
-![n8n_featuresForFree.png](../imagens/n8n/n8n_featuresForFree.png)
+![n8n_featuresForFree.png](n8n_featuresForFree.png)
 
 Com isso, seu n8n já está instalado e para abrir um novo fluxo basta clicar no "**+**" e em "**New workflow**"
-![n8n_Workflow.png](../imagens/n8n/n8n_Workflow.png)
+![n8n_Workflow.png](n8n_Workflow.png)
 ## Usando o n8n
 Sempre que você precisar utilizar o n8n,  **abra o Docker Desktop** e espere que o engine fique ativo (no canto inferior esquerdo do Docker Desktop vai aparecer "**Engine running**")
-![n8n_EngineRunning.png](../imagens/n8n/n8n_EngineRunning.png)
+![n8n_EngineRunning.png](n8n_EngineRunning.png)
 Depois disso acesse `http://localhost:5678` no navegador. É provável que ele já esteja no ar.
 
 Caso isso não aconteça automaticamente, ainda com o Docker Desktop aberto, dentro do **Ubuntu você irá executar os comandos** `cd ~ && docker compose -f ./n8n/compose.yml up -d`
