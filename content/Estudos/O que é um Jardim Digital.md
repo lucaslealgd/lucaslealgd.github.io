@@ -50,7 +50,7 @@ Então, vamos responder...
 
 E agora surge a pergunta...
 ## Como fazer meu jardim digital?
-- Não vou falar de ferramentas aqui, mas em breve vou criar conteúdo explicando como eu uso o [[Obsidian]] pra isso.
+- Não vou falar de ferramentas aqui, mas se você quiser saber mais pode olhar a nota [[Obsidian do zero]]
 - **Quando você tiver consumindo algo** e achar interessante (quando **aquilo te tocar** de alguma forma) **pega o link disso e joga aqui no seu jardim** (cria uma nova nota e coloca a URL lá)
 	- Para praticidade, **cria um grupo no WhatsApp com você** e se você tiver consumindo tiktok/instagram na rua e achar algo legal jogue nesse grupo e depois passa pro seu jardim
 - Tira um tempinho pra **ver aquilo com atenção** e **tenta fazer uma lista de insights interessantes, um resumo ou qualquer anotação sobre o que você achou dele**
