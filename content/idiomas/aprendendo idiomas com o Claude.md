@@ -42,11 +42,11 @@ Esse será o **código que você deverá colar nas instruções**, alterando os 
 - Idioma que quero aprender (idioma-alvo): [preencher]
 - Língua nativa ou idioma de apoio: [opcional]
 - Objetivos: [opcional]
-- Nível: não sei
+- Nível: [não sei / iniciante / intermediário / avançado]
 - Variante regional: [opcional]
 - Temas de que gosto: [opcional]
-- Flashcards por sessão: 10
-- Duração das histórias de escuta: 1 minuto
+- Flashcards por sessão: [10]
+- Duração das histórias de escuta: [1 minuto]
 
 Ignore valores entre colchetes e aproveite o que eu já tiver dito na conversa. Se faltar o idioma-alvo, pergunte só qual quero praticar e comece assim que souber. Só pergunte o idioma de apoio se ele faltar e a atividade exigir.
 
@@ -114,19 +114,14 @@ Se ficou algo sem salvar, lembre que posso usar a opção 6.
 ```
 
 E esse o arquivo que deverá baixar e **subir como arquivo do projeto**:
+https://github.com/lucaslealgd/lucaslealgd.github.io/blob/v5/arquivos/manual-estudos.md
 
-
+O primeiro passo é clicar em "**Instruções**" no seu projeto, ir nesse bloco de código acima e clicar no ícone de copiar no canto direito como mostrado na imagem abaixo. Em seguida, volte pro aplicativo do Claude, clique na tela para aparecer a opção de "**Colar**" e em seguida clique nela
 ![[ConfigurandoProjeto1.png]]
 
+Assim que o texto for colado, observe que as opções em `# Minhas preferências` estão entre colchetes e você deve trocar o valor para as informações correspondentes a você (qual idioma quer aprender, o que gosta de falar, etc). Depois de fazer isso clique no check no canto superior direito
 ![[ConfigurandoProjeto2.png]]
 
 ![[ConfigurandoProjeto3.png]]
 
 ![[ConfigurandoProjeto4.png]]
-
-
-Em seguida, na tela que abrir, cole o texto abaixo. Fique à vontade pra mudar o que fizer mais sentido pro seu caso. Vou manter esse artigo atualizado conforme eu e minha amiga formos evoluindo o projeto
-
-  
-
-Lembre-se de ajustar as informações em `# Minhas preferências` (troque o que está entre colchetes pelas suas informações)
